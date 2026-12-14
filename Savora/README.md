@@ -9,8 +9,8 @@ Savora/
 ├── README.md
 └── docs/
     ├── casos-de-uso/        Casos de uso extendidos en formato CRUD (Excel)
-    ├──diagramas/           Diagramas de casos de uso (PDF)
-    ├──estimacion-costos/   Estimación de costos del software (Excel)
+    ├── diagramas/           Diagramas de casos de uso (PDF)
+    ├── estimacion-costos/   Estimación de costos del software (Excel)
     └── mockup/              Prototipo visual de la interfaz del cliente (PDF)
      
 ```
