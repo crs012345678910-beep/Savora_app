@@ -9,15 +9,16 @@ Savora/
 ├── README.md
 └── docs/
     ├── casos-de-uso/        Casos de uso extendidos en formato CRUD (Excel)
-    ├── diagramas/           Diagramas de casos de uso (draw.io y PDF)
-    └── estimacion-costos/   Estimación de costos del software
+    ├── diagramas/           Diagramas de casos de uso (PDF)
+    ├── mockup/              Prototipo visual de la interfaz del cliente (PDF)
+    └── estimacion-costos/   Estimación de costos del software (Excel)
 ```
 
 | Carpeta | Archivo | Contenido |
 |---|---|---|
 | `docs/casos-de-uso` | `Casos_de_uso_extendidos_Savora.xlsx` | Un resumen y una hoja por caso de uso (CU01–CU12) con flujos CRUD y excepciones |
-| `docs/diagramas` | `Casos_de_uso_Savora.drawio` | Diagrama general y un diagrama por actor. Se abre en [draw.io](https://app.diagrams.net) |
 | `docs/diagramas` | `Casos_de_uso_Savora.pdf` | Exportación en PDF de los diagramas (5 páginas) |
+| `docs/mockup` | `Mockup_Savora.pdf` | Prototipo de 7 pantallas del Cliente: inicio de sesión, registro, inicio, personalizar plato, checkout, seguimiento del pedido y perfil |
 | `docs/estimacion-costos` | `Estimacion_de_Costos_del_Software.xlsx` | Infraestructura, proveedores, talento humano y resumen ejecutivo |
 
 ## Actores
@@ -43,6 +44,20 @@ Savora/
 | RF10 / CU10 | Gestionar entregas |
 | RF11 / CU11 | Gestionar comentarios |
 | RF12 / CU12 | Generar reportes |
+
+## Mockup
+
+| # | Pantalla | Caso de uso |
+|---|---|---|
+| 1 | Iniciar sesión | CU01 |
+| 2 | Crear cuenta | CU01 (extend: Registrarse) |
+| 3 | Inicio: categorías, ofertas y restaurantes | CU03, CU04, CU05 |
+| 4 | Personalizar plato | CU05, CU06 |
+| 5 | Checkout y confirmación del pedido | CU06, CU07 |
+| 6 | Seguimiento del pedido | CU07, CU10 |
+| 7 | Perfil del usuario | CU02 |
+
+El mockup cubre solo la vista del Cliente.
 
 ## Relaciones entre casos de uso
 
