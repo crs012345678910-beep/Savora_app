@@ -9,17 +9,18 @@ Savora/
 ├── README.md
 └── docs/
     ├── casos-de-uso/        Casos de uso extendidos en formato CRUD (Excel)
-    ├── diagramas/           Diagramas de casos de uso (PDF)
-    ├── mockup/              Prototipo visual de la interfaz del cliente (PDF)
-    └── estimacion-costos/   Estimación de costos del software (Excel)
+    ├──diagramas/           Diagramas de casos de uso (PDF)
+    ├──estimacion-costos/   Estimación de costos del software (Excel)
+    └── mockup/              Prototipo visual de la interfaz del cliente (PDF)
+     
 ```
 
 | Carpeta | Archivo | Contenido |
 |---|---|---|
 | `docs/casos-de-uso` | `Casos_de_uso_extendidos_Savora.xlsx` | Un resumen y una hoja por caso de uso (CU01–CU12) con flujos CRUD y excepciones |
 | `docs/diagramas` | `Casos_de_uso_Savora.pdf` | Exportación en PDF de los diagramas (5 páginas) |
-| `docs/mockup` | `Mockup_Savora.pdf` | Prototipo de 7 pantallas del Cliente: inicio de sesión, registro, inicio, personalizar plato, checkout, seguimiento del pedido y perfil |
 | `docs/estimacion-costos` | `Estimacion_de_Costos_del_Software.xlsx` | Infraestructura, proveedores, talento humano y resumen ejecutivo |
+| `docs/mockup` | `Mockup_Savora.pdf` | Prototipo de 7 pantallas del Cliente: inicio de sesión, registro, inicio, personalizar plato, checkout, seguimiento del pedido y perfil |
 
 ## Actores
 
