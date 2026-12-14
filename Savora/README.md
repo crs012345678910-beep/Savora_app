@@ -8,7 +8,6 @@ Documentación del análisis de **Savora**, un sistema web de comercio electrón
 Savora/
 ├── README.md
 └── docs/
-    ├── ERS/                 Especificación de requisitos (formato IEEE 830)
     ├── casos-de-uso/        Casos de uso extendidos en formato CRUD (Excel)
     ├── diagramas/           Diagramas de casos de uso (draw.io y PDF)
     └── estimacion-costos/   Estimación de costos del software
@@ -16,7 +15,6 @@ Savora/
 
 | Carpeta | Archivo | Contenido |
 |---|---|---|
-| `docs/ERS` | `ERS_Savora_IEEE830.docx` | ERS con los requisitos funcionales RF01–RF12 |
 | `docs/casos-de-uso` | `Casos_de_uso_extendidos_Savora.xlsx` | Un resumen y una hoja por caso de uso (CU01–CU12) con flujos CRUD y excepciones |
 | `docs/diagramas` | `Casos_de_uso_Savora.drawio` | Diagrama general y un diagrama por actor. Se abre en [draw.io](https://app.diagrams.net) |
 | `docs/diagramas` | `Casos_de_uso_Savora.pdf` | Exportación en PDF de los diagramas (5 páginas) |
